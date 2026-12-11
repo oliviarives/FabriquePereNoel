@@ -1,6 +1,4 @@
 package fr.miage.fabriqueperenoel;
 
-public class Fabrique {
-
-
+public class Stock {
 }
